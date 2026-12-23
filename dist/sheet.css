@@ -2371,3 +2371,22 @@ input.sheet-page[value=conditions]~.sheet-page:not(.sheet-conditions),input.shee
 .charsheet .sheet-mg-warn{color:#a01010;font-weight:700}
 .charsheet .sheet-mg-ref{font-size:11px;line-height:1.35}
 .charsheet input.sheet-type[value=mage2]~* fieldset.repeating_abilities{display:none}
+
+.charsheet .sheet-mp-arcana,.charsheet .sheet-mp-spells,.charsheet .sheet-mp-casting,.charsheet .sheet-mp-active,.charsheet .sheet-mp-legacy{display:none!important}
+.charsheet input.sheet-type[value=mage2]~* input.sheet-midtab[value=arcana]~.sheet-midpane.sheet-mp-arcana,.charsheet input.sheet-type[value=mage2]~* input.sheet-midtab[value=spells]~.sheet-midpane.sheet-mp-spells,.charsheet input.sheet-type[value=mage2]~* input.sheet-midtab[value=casting]~.sheet-midpane.sheet-mp-casting,.charsheet input.sheet-type[value=mage2]~* input.sheet-midtab[value=active]~.sheet-midpane.sheet-mp-active,.charsheet input.sheet-type[value=mage2]~* input.sheet-midtab[value=legacy]~.sheet-midpane.sheet-mp-legacy{display:block!important}
+.charsheet .sheet-mg-sub{display:none}
+.charsheet input.sheet-mg-page[value=arcana]~.sheet-mg-arc-dots,.charsheet input.sheet-mg-page[value=att]~.sheet-mg-arc-att,.charsheet input.sheet-mg-spage[value=rotes]~.sheet-mg-sp-rotes,.charsheet input.sheet-mg-spage[value=praxes]~.sheet-mg-sp-prax,.charsheet input.sheet-mg-spage[value=known]~.sheet-mg-sp-known,.charsheet input.sheet-mg-spage[value=grimoires]~.sheet-mg-sp-grim{display:block}
+.charsheet input.sheet-mg-page[value=arcana]~.sheet-mg-subtabs button.sheet-mg-arc-btn,.charsheet input.sheet-mg-page[value=att]~.sheet-mg-subtabs button.sheet-mg-att-btn,.charsheet input.sheet-mg-spage[value=rotes]~.sheet-mg-subtabs button.sheet-mg-sp-rotes-btn,.charsheet input.sheet-mg-spage[value=praxes]~.sheet-mg-subtabs button.sheet-mg-sp-prax-btn,.charsheet input.sheet-mg-spage[value=known]~.sheet-mg-subtabs button.sheet-mg-sp-known-btn,.charsheet input.sheet-mg-spage[value=grimoires]~.sheet-mg-subtabs button.sheet-mg-sp-grim-btn{opacity:1;background-color:rgba(160,40,40,.28)!important;border-color:#b06a3a!important}
+.charsheet .sheet-mg-arcs{display:grid;grid-template-columns:1fr 1fr;gap:1px 8px}
+.charsheet .sheet-mg-yan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px 6px;margin:3px 0}
+.charsheet .sheet-mg-id{margin:1px 0 3px}
+.charsheet .sheet-mg-id label{font-size:11px;gap:3px}
+.charsheet .sheet-mg-id input[type=text]{width:92px;height:18px;margin:0}
+.charsheet .sheet-mg-subtabs{margin:0 0 4px}
+.charsheet label.sheet-switch .sheet-sw-track{display:inline-block}
+.charsheet .sheet-mg-yan label.sheet-switch{white-space:nowrap;font-size:11px}
+.charsheet .sheet-mp-casting input[type=number],.charsheet .sheet-mp-casting select{width:auto;max-width:120px;height:18px}
+.charsheet .sheet-mp-casting label{font-size:11px}
+.charsheet label.sheet-switch>.sheet-sw-track{display:inline-block!important;width:28px!important;height:14px!important;border-radius:7px!important;background:#666!important}
+.charsheet .sheet-page1 input.sheet-midtab[value=arcana]~.sheet-columns.sheet-columns,.charsheet .sheet-page1 input.sheet-midtab[value=spells]~.sheet-columns.sheet-columns,.charsheet .sheet-page1 input.sheet-midtab[value=casting]~.sheet-columns.sheet-columns,.charsheet .sheet-page1 input.sheet-midtab[value=active]~.sheet-columns.sheet-columns,.charsheet .sheet-page1 input.sheet-midtab[value=legacy]~.sheet-columns.sheet-columns{display:none!important}
+.charsheet[class][class][class][class] .sheet-page1 input.sheet-midtab[value=arcana]~.sheet-columns,.charsheet[class][class][class][class] .sheet-page1 input.sheet-midtab[value=spells]~.sheet-columns,.charsheet[class][class][class][class] .sheet-page1 input.sheet-midtab[value=casting]~.sheet-columns,.charsheet[class][class][class][class] .sheet-page1 input.sheet-midtab[value=active]~.sheet-columns,.charsheet[class][class][class][class] .sheet-page1 input.sheet-midtab[value=legacy]~.sheet-columns{display:none!important}
