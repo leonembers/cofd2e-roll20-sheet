@@ -162,7 +162,7 @@
 .sheet-background{background:0 0;position:relative;padding:18px 80px 80px 90px;width:905px}
 .sheet-background-image{width:100%;z-index:-1}
 .sheet-diceroller>input.sheet-rollstyle[value=attack]~* .sheet-rollstyle:not(.sheet-attack),.sheet-diceroller>input.sheet-rollstyle[value=sheet]~* .sheet-rollstyle:not(.sheet-sheet),.sheet-diceroller>input.sheet-rollstyle[value=simple]~* .sheet-rollstyle:not(.sheet-simple),input.sheet-archery-era:not([value="1"])~.sheet-is-archery-era,input.sheet-archery-era[value="1"]~.sheet-not-archery-era,input.sheet-enigmas-era:not([value="1"])~.sheet-is-enigmas-era,input.sheet-enigmas-era[value="1"]~.sheet-not-enigmas-era,input.sheet-if:not([value="1"])~.sheet-eq-1,input.sheet-if[value="1"]~.sheet-ne-1,input.sheet-if[value="10"]~.sheet-ne-10,input.sheet-if[value="11"]~.sheet-ne-11,input.sheet-if[value="12"]~.sheet-ne-12,
-input.sheet-if[value="13"]~.sheet-ne-13,input.sheet-if[value="14"]~.sheet-ne-14,input.sheet-if[value="15"]~.sheet-ne-15,input.sheet-if[value="2"]~.sheet-ne-2,input.sheet-if[value="3"]~.sheet-ne-3,input.sheet-if[value="4"]~.sheet-ne-4,input.sheet-if[value="5"]~.sheet-ne-5,input.sheet-if[value="6"]~.sheet-ne-6,input.sheet-if[value="7"]~.sheet-ne-7,input.sheet-if[value="8"]~.sheet-ne-8,input.sheet-if[value="9"]~.sheet-ne-9,
+input.sheet-if[value="13"]~.sheet-ne-13,input.sheet-if[value="14"]~.sheet-ne-14,input.sheet-if[value="15"]~.sheet-ne-15,input.sheet-if[value="16"]~.sheet-ne-16,input.sheet-if[value="17"]~.sheet-ne-17,input.sheet-if[value="18"]~.sheet-ne-18,input.sheet-if[value="19"]~.sheet-ne-19,input.sheet-if[value="20"]~.sheet-ne-20,input.sheet-if[value="21"]~.sheet-ne-21,input.sheet-if[value="22"]~.sheet-ne-22,input.sheet-if[value="23"]~.sheet-ne-23,input.sheet-if[value="24"]~.sheet-ne-24,input.sheet-if[value="2"]~.sheet-ne-2,input.sheet-if[value="3"]~.sheet-ne-3,input.sheet-if[value="4"]~.sheet-ne-4,input.sheet-if[value="5"]~.sheet-ne-5,input.sheet-if[value="6"]~.sheet-ne-6,input.sheet-if[value="7"]~.sheet-ne-7,input.sheet-if[value="8"]~.sheet-ne-8,input.sheet-if[value="9"]~.sheet-ne-9,
 input.sheet-ride-era:not([value="1"])~.sheet-is-ride-era,input.sheet-ride-era[value="1"]~.sheet-not-ride-era,input[type=checkbox].sheet-entry-toggle:not(:checked)~.sheet-entry-body{display:none}
 .sheet-background-image::after{content:"";top:0;left:0;bottom:0;right:0;position:absolute;z-index:-1}
 input.sheet-game-line[value=homebrew]~.sheet-background-image::after,input.sheet-game-line[value=mortal]~.sheet-background-image::after{background:url(https://raw.githubusercontent.com/Roll20/roll20-character-sheets/master/Chronicles%20of%20Darkness/images/chronicles-bg.jpg);background-size:100% 100%;opacity:.2}
@@ -870,8 +870,8 @@ input.sheet-type[value=werewolf2]~* .sheet-ig2>.sheet-ifield:has(input[name=attr
 .charsheet input.sheet-type[value=werewolf2]~* input.sheet-midtab~.sheet-columns.sheet-mummy,.charsheet input.sheet-type[value=werewolf2]~* input.sheet-midtab~.sheet-columns.sheet-werewolf,.charsheet[class] .sheet-bloodbone{display:none!important}
 input.sheet-type[value=werewolf2]~* .sheet-ig2>.sheet-ifield:has(input[name=attr_Virtue]){grid-column:1/2!important;grid-row:4!important}
 input.sheet-type[value=werewolf2]~* .sheet-ig2>.sheet-ifield:has(input[name=attr_Vice]){grid-column:2/3!important;grid-row:4!important}
-.charsheet[class][class] .sheet-page1 .sheet-grow>.sheet-flex>div:last-child{flex:0 0 206px!important;width:206px!important;min-width:206px!important;max-width:206px!important}
-.charsheet[class][class] .sheet-page1 .sheet-healthboxes{flex-wrap:nowrap!important;justify-content:center}
+.charsheet[class][class] .sheet-page1 .sheet-grow>.sheet-flex>div:last-child{flex:0 0 230px!important;width:230px!important;min-width:230px!important;max-width:230px!important}
+.charsheet[class][class] .sheet-page1 .sheet-healthboxes{flex-wrap:wrap!important;justify-content:center}
 .charsheet[class] .sheet-background{display:flex!important;flex-wrap:wrap!important;align-items:flex-end;align-content:flex-start}
 .charsheet[class] .sheet-background>.repcontainer,.charsheet[class] .sheet-background>div,.charsheet[class] .sheet-background>fieldset{flex:0 0 100%;order:3;min-width:0}
 .charsheet[class] .sheet-background>.sheet-km-banner,.charsheet[class] .sheet-background>.sheet-topinfo{order:0}
@@ -2125,18 +2125,18 @@ input.sheet-type[value=beast]~.sheet-background-image .sheet-bgart{display:block
 .charsheet[class][class][class][class][class][class][class][class][class][class][class][class] .sheet-mp-auspice .sheet-tribe-block{margin-top:12px!important}
 
 /* Single-form browser */
-.charsheet[class][class][class][class][class][class][class][class][class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > .sheet-fcard{display:none!important;grid-template-columns:35% minmax(0,1fr)!important;gap:8px!important;align-items:stretch!important}
+.charsheet[class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > .sheet-fcard{display:none!important;grid-template-columns:35% minmax(0,1fr)!important;gap:8px!important;align-items:stretch!important}
 .charsheet[class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards .sheet-fc-img{grid-column:1;grid-row:1;width:100%!important;max-width:none!important;height:auto!important;min-height:0!important;margin:0!important;align-self:stretch;justify-self:stretch}
 .charsheet[class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards .sheet-fc-head{grid-column:2;grid-row:1;display:flex!important;flex-direction:column!important;align-items:stretch!important;min-width:0!important;gap:6px!important}
 .charsheet[class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards .sheet-fc-head > .sheet-fc-stats{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important;gap:3px!important}
 .charsheet[class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards .sheet-fc-head .sheet-fc-stat{display:flex!important;justify-content:space-between!important;font-size:12px!important;line-height:18px!important;padding:0 6px!important}
 .charsheet[class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > .sheet-fcard > :not(input):not(.sheet-fc-img):not(.sheet-fc-head):not(.sheet-fc-glow){grid-column:1/-1;min-width:0}
-.charsheet[class][class][class][class][class][class][class][class][class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > input.sheet-form-view[value="hishu"] ~ .sheet-fc-hishu,
-.charsheet[class][class][class][class][class][class][class][class][class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > input.sheet-form-view[value="dalu"] ~ .sheet-fc-dalu,
-.charsheet[class][class][class][class][class][class][class][class][class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > input.sheet-form-view[value="gauru"] ~ .sheet-fc-gauru,
-.charsheet[class][class][class][class][class][class][class][class][class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > input.sheet-form-view[value="urkhar"] ~ .sheet-fc-urkhar,
-.charsheet[class][class][class][class][class][class][class][class][class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > input.sheet-form-view[value="urshul"] ~ .sheet-fc-urshul,
-.charsheet[class][class][class][class][class][class][class][class][class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > input.sheet-form-view[value="urhan"] ~ .sheet-fc-urhan{display:grid!important}
+.charsheet[class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > input.sheet-form-view[value="hishu"] ~ .sheet-fc-hishu,
+.charsheet[class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > input.sheet-form-view[value="dalu"] ~ .sheet-fc-dalu,
+.charsheet[class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > input.sheet-form-view[value="gauru"] ~ .sheet-fc-gauru,
+.charsheet[class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > input.sheet-form-view[value="urkhar"] ~ .sheet-fc-urkhar,
+.charsheet[class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > input.sheet-form-view[value="urshul"] ~ .sheet-fc-urshul,
+.charsheet[class][class][class][class][class][class][class][class] .sheet-mp-forms .sheet-fcards > input.sheet-form-view[value="urhan"] ~ .sheet-fc-urhan{display:grid!important}
 
 .charsheet .sheet-form-browser{margin:0 0 8px;text-align:center}
 .charsheet .sheet-form-actions{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}
